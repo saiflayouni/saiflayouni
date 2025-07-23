@@ -58,11 +58,9 @@
 
 ---
 
-## 🗂 Libyana Project – Integration Architecture
+## 🗂 Projects – Integration Architecture
 
 📌 Real architecture implemented in production for a telecom operator:
-
-![System Integration Diagram](https://drive.google.com/uc?export=view&id=1aD2YxF_YkMdT91heJKfZOrIqG_Hhf0Gh)
 
 - Integration with **AirOn360 Entitlement Server**
 - Load balancing via **F5**
