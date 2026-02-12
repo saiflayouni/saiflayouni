@@ -59,9 +59,6 @@
 - ✅ Scrum Fundamentals Certified
 
 ---
-
-## 🗂 Libyana Integration Architecture
-
 📌 Real production architecture with telecom-grade components:
 
 ![System Integration Diagram](https://drive.google.com/uc?export=view&id=1aD2YxF_YkMdT91heJKfZOrIqG_Hhf0Gh)
