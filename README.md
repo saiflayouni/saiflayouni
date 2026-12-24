@@ -1,112 +1,64 @@
-<!--👋 Banner-->
-<center>
-  <img alt="Header" src="https://drive.google.com/uc?export=view&id=1411xjYJwZv58vu5XXvUYNH4GBj-Tkcwp"/>
-</center>
+# Saif Eddine Layouni
 
-# 👨‍💻 Saif Eddine Layouni
+**API & Integration Engineer | Apigee X | WSO2 | Google Cloud | Open-source contributor**
 
-**`Junior Middleware & Integration Engineer | WSO2 MI, APIM, IS | Spring Boot | Angular | Kubernetes | Telecom Use Cases`**
+I design and secure APIs for telecom and enterprise systems at PRISMA International in Tunis. My current focus is protecting AI agents at the API gateway.
 
-🎯 Passionate about system integration, full-stack solutions, and cloud-native architectures — especially for telecom and enterprise environments.
+> No AI without APIs.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/saifeddinelayouni/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://saifeddinelayouni.medium.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@saif.layouni)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/saiflayouni1)
 
-## 🧠 About Me
+## What I work on
 
-🔹 Junior Integration Consultant working hands-on with **WSO2 products**:  
- • **Micro Integrator (MI)** – mediation, orchestration, logging  
- • **API Manager (APIM)** – API publishing, security policies  
- • **Identity Server (IS)** – SSO, token introspection, OAuth2  
+- **API management:** Apigee X and Hybrid, WSO2 API Manager
+- **Integration:** WSO2 Micro Integrator, Apache Camel, enterprise integration patterns
+- **API security:** OAuth 2.0, OIDC, mTLS, token introspection, WSO2 Identity Server
+- **AI gateways:** prompt-injection controls, agent loop detection, model routing
+- **Telecom:** eSIM, VoLTE, device entitlement, Diameter
 
-🔹 Experience with full-stack apps using **Spring Boot** (backend) and **Angular** (frontend)  
-🔹 Strong DevOps culture: **Kubernetes**, **Docker**, **Prometheus**, **Grafana**  
-🔹 Focused on telecom use cases: **eSIM**, **VoLTE**, **Entitlement**, **NSX**, **DSG**
+## Featured projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [apigee-ai-guardrails](https://github.com/saiflayouni/apigee-ai-guardrails) | Blocks prompt injection at the gateway and inside the agent | Apigee, Model Armor, ADK, Cloud Run |
+| [apigee-agent-loop-detector](https://github.com/saiflayouni/apigee-agent-loop-detector) | Stops AI agents stuck in infinite loops, using hop counts and semantic checks | Apigee X, Gemini |
+| [apigee-payload-mapper](https://github.com/saiflayouni/apigee-payload-mapper) | Infers a new field mapping when a partner API changes its payload | Apigee X, Gemini |
+| [ikanos-telecom-poc](https://github.com/saiflayouni/ikanos-telecom-poc) | Combines a legacy XML API and a REST API into one MCP tool | Ikanos, MCP |
+| [smart-llm-gateway](https://github.com/saiflayouni/smart-llm-gateway) | Routes requests between Gemini and Groq by task type | Node.js, Cloud Run |
 
-## 🚀 Use Cases & Workflows
+## Open-source contributions
 
-| Use Case               | Description                                                                 |
-|------------------------|-----------------------------------------------------------------------------|
-| 🛰 eSIM Transfer        | Validate IMSI/token/correlation ID + call OSS backend via WSO2 MI           |
-| 📡 VoLTE               | Diameter authentication + provisioning via DSG/HSS                          |
-| 📲 Baseline Entitlement| Logger API, device validation (Apple/Android) + OAuth2/mTLS via IS          |
-| 🔄 Carrier Auth        | Token introspection via **WSO2 Identity Server** to extract IMSI            |
-| ⚙️ Workflow Automation | Airflow pipeline to rotate logs, track KPIs, and generate daily reports     |
+Merged pull requests in 2026:
 
----
+- **GoogleCloudPlatform/bank-of-anthos:** run databases as a non-root user ([#2559](https://github.com/GoogleCloudPlatform/bank-of-anthos/pull/2559)), return correct status codes on failed transactions ([#2558](https://github.com/GoogleCloudPlatform/bank-of-anthos/pull/2558))
+- **GoogleCloudPlatform/microservices-demo:** retry and log cart failures at checkout ([#3592](https://github.com/GoogleCloudPlatform/microservices-demo/pull/3592))
+- **wso2/integration-control-plane:** redirect to login when the SSO session expires ([#691](https://github.com/wso2/integration-control-plane/pull/691))
+- **naftiko/ikanos:** two HTTP authentication fixes ([#716](https://github.com/naftiko/ikanos/pull/716), [#707](https://github.com/naftiko/ikanos/pull/707))
+- **jentic/jentic-api-scorecard:** `convert` command and clearer Docker errors ([#253](https://github.com/jentic/jentic-api-scorecard/pull/253), [#236](https://github.com/jentic/jentic-api-scorecard/pull/236), [#192](https://github.com/jentic/jentic-api-scorecard/pull/192))
 
-## 🧰 Technologies
+## Community
 
-<p>
-  <img alt="WSO2" src="https://img.shields.io/badge/WSO2-MI|APIM|IS-E16E00?style=for-the-badge"/>
-  <img alt="Spring Boot" src="https://img.shields.io/badge/SpringBoot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-CF2B03.svg?style=for-the-badge&logo=apache-airflow&logoColor=white"/>
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+- Co-organizer, GDG Monastir
+- Organizer, APIOps North Africa
+- Member, Java User Group Tunisia
+- APIsec University Ambassador
+- DevFest speaker on securing AI agents with Apigee
+- Author of *Beyond the Gateway*, a monthly LinkedIn newsletter
 
----
+## Certifications
 
-## 📜 Certifications
+Apigee X (Google) · KCNA · WSO2 Certified Micro Integrator Practitioner V4 · Gravitee Architect · API Security Fundamentals
 
-- ✅ [WSO2 Certified Micro Integrator - V4](https://www.linkedin.com/feed/update/urn:li:activity:7236356320197525505-dgQv)  
-- ✅ [Apache Airflow Fundamentals – Astronomer](https://www.credly.com/go/9iAO57aQ)  
-- ✅ [PingCAP TiDB Practitioner](https://tidb.io/certification?courseid=a59a-0e97-8951-f797)  
-- ✅ Oracle Cloud Infrastructure AI Foundations  
-- ✅ APIsec University Ambassador  
-- ✅ Scrum Fundamentals Certified
+## Tech stack
 
----
-📌 Real production architecture with telecom-grade components:
+- **Languages:** Java, Python, JavaScript, SQL, Bash
+- **Cloud and DevOps:** Google Cloud, Kubernetes, Docker, GitHub Actions, Jenkins
+- **Observability:** ELK, Prometheus, Grafana
+- **Data:** PostgreSQL, MySQL, MongoDB
 
-![System Integration Diagram](https://drive.google.com/uc?export=view&id=1aD2YxF_YkMdT91heJKfZOrIqG_Hhf0Gh)
+## Contact
 
-- API Gateway: **WSO2 APIM**  
-- Mediation Layer: **WSO2 Micro Integrator**  
-- Authentication & Token Validation: **WSO2 Identity Server**  
-- Load balancing via **F5**, secure transport with **mTLS**  
-- Interaction with Entitlement Server, HSS, DSG, OSS
-
----
-
-## 💼 Projects
-
-- 🛰 **Telecom PoCs**: eSIM Transfer, Watch Entitlement, VoWiFi, API Logger  
-- 📦 **Full Stack Development**: Node.js/PostgreSQL backend + Angular/Spring Boot frontend  
-- 📈 **Observability & Analytics**: WSO2 logs → SQL DB → Grafana dashboards  
-- ☸️ **Kubernetes Deployments**: WSO2 stack with HAProxy & Prometheus  
-- 🔄 **Airflow Workflows**: Log management, alerting, automation
-
----
-
-## 🔗 Useful Links
-
-- 🔹 [GitHub](https://github.com/saiflayouni)  
-- 🔹 [LinkedIn](https://www.linkedin.com/in/saifeddinelayouni/)  
-- 🔹 [Airflow Certification](https://www.credly.com/go/9iAO57aQ)  
-- 🔹 [TiDB Certification](https://tidb.io/certification?courseid=a59a-0e97-8951-f797)
-
----
-
-## 📩 Let's Connect
-
-If you're building APIs, securing telecom services, or deploying middleware in the cloud — feel free to reach out:
-
-📧 [saiflayouni77@gmail.com](mailto:saiflayouni77@gmail.com)  
-📍 Tunis, Tunisia  
-🔗 [linkedin.com/in/saifeddinelayouni](https://linkedin.com/in/saifeddinelayouni)
-
----
-
-<details>
-<summary>🛠️ Additional Skills</summary>
-
-- **Languages**: Java, Python, SQL, JavaScript, Bash  
-- **Middleware & APIs**: WSO2 MI / APIM / IS, Swagger, Postman  
-- **Cloud & DevOps**: Docker, Kubernetes, GitHub Actions, Jenkins  
-- **Monitoring**: ELK, Prometheus, Grafana  
-- **Databases**: PostgreSQL, MySQL, MongoDB, TiDB  
-- **Frontend/Backend**: Angular, React, FastAPI, Spring Boot  
-</details>
+Working on APIs, telecom integration or AI agent security? Message me on [LinkedIn](https://www.linkedin.com/in/saifeddinelayouni/) or email [saiflayouni77@gmail.com](mailto:saiflayouni77@gmail.com).
